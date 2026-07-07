@@ -1,0 +1,15 @@
+HARMONY - Render
+
+Tipo de servicio recomendado: Web Service
+Build Command:
+corepack enable && pnpm install --frozen-lockfile && pnpm run build
+
+Start Command:
+pnpm start
+
+Node:
+22
+
+Importante:
+- No lo subas como Static Site si quieres que funcionen API, login local, SQLite y Spotify Connect.
+- Si usas Spotify, agrega la URL publica de Render en Spotify Developers como Redirect URI: https://TU-APP.onrender.com/
